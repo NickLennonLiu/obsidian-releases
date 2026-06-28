@@ -36167,5 +36167,12 @@
     "author": "Thomas Jeong",
     "description": "Korean Bible sidebar (개역한글/개역개정/NIV/KJV) with quick reference search like 히3 or Heb 3. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "korthomasjeong/bible-sidecar-KR"
+  },
+  {
+    "id": "codex-session-archive",
+    "name": "Codex Session Archive",
+    "author": "river",
+    "description": "Export local Codex archived sessions to Markdown notes grouped by workspace. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "NickLennonLiu/obsidian-codex-session-archive"
   }
 ]
